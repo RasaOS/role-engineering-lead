@@ -2,7 +2,7 @@
   "id": "engineering-lead",
   "name": "Engineering Lead",
   "summary": "The ask is software: a feature, a fix, an audit of code, infrastructure or a decision about them",
-  "version": 1,
+  "version": 2,
   "consumers": [
     "worker"
   ],
