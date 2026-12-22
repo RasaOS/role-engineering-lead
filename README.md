@@ -1,6 +1,6 @@
 # role-engineering-lead
 
-**Version:** 0.1.0 · `rasa.module.role.engineering-lead` · public
+**Version:** 0.2.0 · `rasa.module.role.engineering-lead` · public
 
 The **Engineering Lead** role (`engineering-lead`) as a RasaOS role module. The ask is software: a feature, a fix, an audit of code, infrastructure or a decision about them
 
@@ -18,7 +18,7 @@ Role version **1**, from galt `router/src/crew/leads.ts` + bus-contract `CREW_BA
 
 ## Loading it
 
-- **As an agent's brain:** `galt agent new <name> --brain RasaOS/role-engineering-lead@v0.1.0`. galt reads `role.json` and `prompt.md`. There is no role assignment this way, so no grants.
+- **As an agent's brain:** `galt agent new <name> --brain RasaOS/role-engineering-lead@v0.2.0`. galt reads `role.json` and `prompt.md`. There is no role assignment this way, so no grants.
 - **In a crew:** a crew hires it by its card name `engineering` once galt reads crew roles from the role list (tenant ADR 2026-10-28-one-role-list); until then galt runs its in-code copy.
 - **Public:** any computer can fetch it. No vault token is needed.
 
